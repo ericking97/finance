@@ -1,3 +1,3 @@
-# Portfolio
+# Finance
 
-Basic exercise
+A glanze at modern vainilla python

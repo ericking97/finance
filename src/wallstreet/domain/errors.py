@@ -1,0 +1,2 @@
+class SanitizationError(Exception):
+    pass
